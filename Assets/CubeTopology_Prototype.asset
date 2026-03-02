@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82078581d6e4c91478032f87a02c989c, type: 3}
+  m_Name: CubeTopology_Prototype
+  m_EditorClassIdentifier: Assembly-CSharp::CubePuzzle.CubeTopology
+  connections:
+  - fromFace: 0
+    fromEdge: 2
+    toFace: 5
+    toEdge: 0
+  - fromFace: 5
+    fromEdge: 0
+    toFace: 0
+    toEdge: 2
+  - fromFace: 5
+    fromEdge: 3
+    toFace: 2
+    toEdge: 1
+  - fromFace: 2
+    fromEdge: 1
+    toFace: 5
+    toEdge: 3
+  - fromFace: 5
+    fromEdge: 1
+    toFace: 3
+    toEdge: 3
+  - fromFace: 3
+    fromEdge: 3
+    toFace: 5
+    toEdge: 1
+  - fromFace: 5
+    fromEdge: 2
+    toFace: 1
+    toEdge: 0
+  - fromFace: 1
+    fromEdge: 0
+    toFace: 5
+    toEdge: 2
+  - fromFace: 1
+    fromEdge: 2
+    toFace: 4
+    toEdge: 0
+  - fromFace: 4
+    fromEdge: 0
+    toFace: 1
+    toEdge: 2
+  - fromFace: 0
+    fromEdge: 3
+    toFace: 2
+    toEdge: 0
+  - fromFace: 2
+    fromEdge: 0
+    toFace: 0
+    toEdge: 3
+  - fromFace: 0
+    fromEdge: 1
+    toFace: 3
+    toEdge: 0
+  - fromFace: 3
+    fromEdge: 0
+    toFace: 0
+    toEdge: 1
+  - fromFace: 0
+    fromEdge: 0
+    toFace: 4
+    toEdge: 2
+  - fromFace: 4
+    fromEdge: 2
+    toFace: 0
+    toEdge: 0
+  - fromFace: 2
+    fromEdge: 3
+    toFace: 4
+    toEdge: 3
+  - fromFace: 4
+    fromEdge: 3
+    toFace: 2
+    toEdge: 3
+  - fromFace: 2
+    fromEdge: 2
+    toFace: 1
+    toEdge: 3
+  - fromFace: 1
+    fromEdge: 3
+    toFace: 2
+    toEdge: 2
+  - fromFace: 3
+    fromEdge: 1
+    toFace: 4
+    toEdge: 1
+  - fromFace: 4
+    fromEdge: 1
+    toFace: 3
+    toEdge: 1
+  - fromFace: 3
+    fromEdge: 2
+    toFace: 1
+    toEdge: 1
+  - fromFace: 1
+    fromEdge: 1
+    toFace: 3
+    toEdge: 2
